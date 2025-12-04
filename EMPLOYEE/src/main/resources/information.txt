@@ -1,0 +1,9 @@
+// why we need entityDTO
+when we have some sensitive data in entity just like password,
+so we don't want to expose to user, so we create dto
+for while storing in db
+we need entity, so we need one mapper to convert entity to dto and dto to entity
+so here we use object mapper
+
+//Service Discovery
+it acts as registry in which address of all the instance are tracked.
